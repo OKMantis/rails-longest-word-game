@@ -13,3 +13,8 @@
  *= require_tree .
  *= require_self
  */
+
+ .letter {
+  background-color: #00b0ff;
+  color: white;
+ }
